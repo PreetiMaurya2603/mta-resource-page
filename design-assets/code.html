@@ -1,0 +1,507 @@
+<!DOCTYPE html><html class="scroll-smooth" lang="en"><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet"><script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script><script id="tailwind-config">try{try{
+        try {
+            tailwind.config = {
+                darkMode: "class",
+                theme: {
+                    extend: {
+                        "colors": {
+                            "surface-tint": "#006b58",
+                            "error": "#ba1a1a",
+                            "on-secondary-fixed-variant": "#7a2f00",
+                            "inverse-surface": "#34302b",
+                            "on-error": "#ffffff",
+                            "tertiary": "#5f5e5e",
+                            "outline-variant": "#bbcac3",
+                            "error-container": "#ffdad6",
+                            "surface-bright": "#fff8f3",
+                            "on-tertiary-container": "#434242",
+                            "on-tertiary": "#ffffff",
+                            "surface-container": "#f5ece5",
+                            "surface-container-low": "#fbf2eb",
+                            "surface-container-high": "#efe7df",
+                            "on-primary-container": "#004c3e",
+                            "tertiary-container": "#b1afaf",
+                            "secondary": "#a04100",
+                            "on-secondary-container": "#682700",
+                            "primary-container": "#27c5a5",
+                            "on-primary-fixed": "#002019",
+                            "outline": "#6c7a75",
+                            "on-primary": "#ffffff",
+                            "on-secondary-fixed": "#351000",
+                            "tertiary-fixed": "#e5e2e1",
+                            "surface": "#fff8f3",
+                            "on-tertiary-fixed": "#1b1b1c",
+                            "primary": "#006b58",
+                            "secondary-container": "#fe8443",
+                            "primary-fixed-dim": "#4bddbc",
+                            "on-error-container": "#93000a",
+                            "background": "#fff8f3",
+                            "inverse-primary": "#4bddbc",
+                            "on-primary-fixed-variant": "#005142",
+                            "secondary-fixed-dim": "#ffb693",
+                            "on-background": "#1e1b17",
+                            "surface-container-highest": "#e9e1da",
+                            "on-tertiary-fixed-variant": "#474746",
+                            "surface-variant": "#e9e1da",
+                            "surface-container-lowest": "#ffffff",
+                            "on-surface-variant": "#3c4a45",
+                            "on-secondary": "#ffffff",
+                            "on-surface": "#1e1b17",
+                            "primary-fixed": "#6dfad7",
+                            "tertiary-fixed-dim": "#c8c6c5",
+                            "surface-dim": "#e1d9d1",
+                            "inverse-on-surface": "#f8efe8",
+                            "secondary-fixed": "#ffdbcc"
+                        },
+                        "borderRadius": {
+                            "DEFAULT": "0.125rem",
+                            "lg": "0.25rem",
+                            "xl": "0.5rem",
+                            "full": "0.75rem"
+                        },
+                        "spacing": {
+                            "margin-desktop": "48px",
+                            "margin-mobile": "16px",
+                            "gutter": "24px",
+                            "xxl": "48px",
+                            "sm": "8px",
+                            "base": "4px",
+                            "md": "16px",
+                            "lg": "24px",
+                            "xl": "32px",
+                            "xs": "4px",
+                            "container-max": "1280px"
+                        },
+                        "fontFamily": {
+                            "body": ["Inter", "sans-serif"],
+                            "h1": ["Inter", "sans-serif"],
+                            "h2": ["Inter", "sans-serif"],
+                            "h3": ["Inter", "sans-serif"]
+                        },
+                        "fontSize": {
+                            "h1": ["48px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                            "h2": ["36px", { "lineHeight": "1.3", "fontWeight": "700" }],
+                            "h3": ["24px", { "lineHeight": "1.4", "fontWeight": "600" }],
+                            "body": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                            "caption": ["14px", { "lineHeight": "1.4", "letterSpacing": "0.01em", "fontWeight": "400" }]
+                        }
+                    },
+                },
+            }
+        } catch (_e) {}
+    }catch(_e){}}catch(_e){}</script></head><body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<div class="reading-progress" id="progressBar"></div>
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-background/95 backdrop-blur-md border-b border-outline-variant h-16 md:h-20">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop h-full">
+<div class="flex items-center gap-2 md:gap-3">
+<img alt="MarTechAdda Logo" class="h-6 md:h-10 object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLsAjJOH5gSSWZh6eiUQMqnH7CONt_fCdt4jg_oebSVm9Rv7EOlhR5f2ZzhvEzODTFs_bad8t-_GjTcLOZxMzgWPR9agMmNnsVDWfEdiKCn13m2nAvwMB9y2skOZu4_8084bKfhpPRxJ-LMa5wGu2iWVxLsXdiaOu6s_fLg3jZxSG2iIRV1IJl4U7ECvsNosCQopqThve522yR2BoZDMB3w04yfpAFqTJvtOVC-lLUPGEU9Jh5DtKvMPpu0">
+<span class="text-h3 font-h3 text-on-background tracking-tight text-[18px] md:text-h3">MarTechAdda</span>
+</div>
+<div class="flex items-center gap-4 md:gap-6">
+<button class="text-on-background hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-[28px] md:text-[32px]">menu</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-16 md:pt-20 overflow-x-hidden">
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] md:min-h-[90vh] flex items-center justify-center overflow-hidden py-12 md:py-32">
+<!-- Carousel Background -->
+<div class="absolute inset-0 z-0" id="heroCarousel">
+<div class="carousel-item hidden">
+<img alt="Advanced Marketing Technology Visualization" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLuE536czqF5-NBAt0VmjVoBMNQBMEXasRJSXlaqbaraxdW_OsybbYOLb7UbQldJAWrFevKq4f_P4A__sL4nHDA9_Bqaik_V2xm9Kh821YERgSV5bBFsqbKhdEhhTvpf2BpwlunM4sDuZUNQe_bXwQN5HGGwGAk7oFRXOPXRRDZBQMptRH61_JaHbmLj1i4T8pTRclIDxn9feLDtuZNV67VG0U1uQ3_cBz6EDfqJTC5YI4SF3Q43auGbDMA">
+</div>
+<div class="carousel-item active">
+<img alt="Digital Strategy and Data Analytics" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLubsduHmxDutX1yn5fPuPR4hXWBG-znLXNCVUhtNURwHP6BLDVuJ76yis9GlLO0-stglU62PtJr9kXICP3Tc_j9_vQxEjne4RibHrdHaV7KrPKDzYl4YkZeDLpdZpNpHSmQuuMnd6RrZqGRUWYFvV6UUQFPD5VH3R4msRwK0C4zRkl9tBx3duSc4_TsUH7HrRK04QVWjOUvjMCx9CygdcdEKaivXbTS5NUYXQcufVgDZ86fvU23w9att70">
+</div>
+<div class="carousel-item hidden">
+<img alt="Modern MarTech Infrastructure" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida/AP1WRLvw5YvPfr9wozY3vRIdsJbQ0EXXhKXaMTEnfRMhzEyZj1lkupYkQnqbx8dTDprdCszNI-J6ItMa8lK6-TGLYEQxa8Al3R3KyU-QVOMqj_b_ePhoqYKO5FMDGBcqs2kRdX59ODLk16nPch1OYMyLks4pgvg0oXXCzQ0Fqdyd8kxQFRJ8I3EolLwpeREz3Xbzc_zhZMEafz-Iv4y7jbCJ97DIZ9tgiCxrk7-C1Yc-7i78ABPPQC4XyYt1Y4w">
+</div>
+<div class="carousel-item hidden">
+<img alt="Strategic Marketing Collaboration" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAS8yp5Y8wpX5PLPGFAAoMeoSnbqtsJlyr1j9jINRrTfn3jlh6FmYL2n1Dk3ftUMgJ7cX1FEd_M8OeG2DyRnPWk09txSwlDq2W7BqtyNaXst1fhtyZ4CH5wOvq_FeF1AIUJ2Fy0QFI215Or5iKZFseDs-HXloFV5mEfeL3i1uInOlTb3bYzWau_sjCHeF5cdMC9J7rz1wK6LDS22y1yVSWkeiYGI3vkPxC2CQV13E5I5LuCQwpya1BBf1i5MrfRp57ngVO-XzPpT7U">
+</div><div class="carousel-item hidden">
+<img alt="Knowledge Architecture Planning" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB8TYsdbDqhmiQxAH_QZgLQ6D-D4MEeVtir-UqmCnI7FPxEpMkMV4OEpOiWavHSGzb1IzLVmrUNx9mTY5tQHzZbwDOI-ESHykP8xHcKTOE_40ZLWLWRxkiUvSkExoAQpzKScNpO2cTwcOfpeJIvl_jjYWOStM7e4aUnh36bECA0S2hWJD7kWapJIEa-oNvrtHaROC3YMHjZSTeVyuSmsONpAhLjlrpo3Yhh6OOE6uQljxXcgim2x5GUrvz3UVayWteZAAlfi2B8ay4">
+</div></div>
+<!-- Overlays and Decorative Shapes -->
+<div class="absolute inset-0 z-10 bg-black/50 backdrop-blur-[2px]"></div>
+<div class="absolute top-1/4 -left-20 w-48 h-48 md:w-96 md:h-96 bg-primary/20 rounded-full blur-[60px] md:blur-[120px] z-10"></div>
+<div class="absolute bottom-1/4 -right-20 w-48 h-48 md:w-96 md:h-96 bg-secondary/20 rounded-full blur-[60px] md:blur-[120px] z-10"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-20 flex flex-col items-center w-full"><div class="bg-black/40 backdrop-blur-md border border-white/20 p-6 sm:p-10 md:p-16 rounded-[1.5rem] md:rounded-[3rem] shadow-2xl max-w-5xl w-full text-center opacity-100">
+<div class="flex justify-center mb-4 md:mb-8">
+<span class="bg-white/10 border border-white/20 px-4 py-1.5 md:px-6 md:py-2 rounded-full text-[10px] md:text-caption font-bold text-white tracking-[0.2em] uppercase">
+                            KNOWLEDGE ARCHITECTURE
+                        </span>
+</div>
+<h1 class="text-[32px] sm:text-[40px] md:text-[72px] font-h1 text-white mb-4 md:mb-8 leading-tight font-bold">
+                        Strategic <span class="text-[#F47C3C]">Knowledge</span> &amp; Marketing <span class="text-[#F47C3C]">Insights</span>
+</h1>
+<p class="text-[14px] sm:text-[16px] md:text-[22px] font-body text-white max-w-3xl mx-auto mb-8 md:mb-12 leading-relaxed px-2 md:px-0">
+                        The definitive repository for marketing technology insights. Discover deep-dives, market reports, and strategic frameworks engineered for professional growth.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center">
+<button class="bg-primary text-white px-8 py-3.5 md:px-10 md:py-5 rounded-xl md:rounded-2xl font-bold hover:bg-primary/90 transition-all hover:scale-105 active:scale-95 shadow-xl shadow-primary/20 text-[16px] md:text-[18px]">
+                            Browse Experts
+                        </button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-3.5 md:px-10 md:py-5 rounded-xl md:rounded-2xl font-bold hover:bg-white/20 transition-all hover:scale-105 active:scale-95 shadow-xl text-[16px] md:text-[18px]">
+                            Latest Reports
+                        </button>
+</div>
+</div></div>
+<!-- Smooth Transition Bottom -->
+<div class="absolute bottom-0 left-0 w-full overflow-hidden leading-[0] z-20">
+<svg class="relative block w-full h-[30px] md:h-[100px]" data-name="Layer 1" preserveAspectRatio="none" viewBox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg">
+<path class="fill-background" d="M600,112.77C268.63,112.77,0,65.52,0,7.23V120H1200V7.23C1200,65.52,931.37,112.77,600,112.77Z"></path>
+</svg>
+</div>
+</section>
+<!-- Featured Resources -->
+<section class="reveal-node relative py-16 md:py-32 bg-background active">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative">
+<div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-8 md:mb-16 gap-4">
+<div>
+<h2 class="text-[32px] md:text-h1 font-h1 mb-2 md:mb-4 font-bold tracking-tight text-on-background">Featured Intelligence</h2>
+<div class="w-16 md:w-20 h-1 md:h-1.5 bg-primary rounded-full"></div>
+</div>
+<a class="text-primary font-bold flex items-center hover:translate-x-2 transition-transform text-[14px] md:text-body" href="#">
+                        View All <span class="material-symbols-outlined ml-2 text-[20px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-gutter items-stretch">
+<!-- Main Featured -->
+<div class="lg:col-span-7 group cursor-pointer lg:pr-4"><div class="bg-white border border-outline-variant rounded-xl md:rounded-2xl overflow-hidden h-full flex flex-col transition-all duration-500 hover:shadow-2xl">
+<div class="relative h-full flex flex-col">
+<div class="relative h-full overflow-hidden">
+<img alt="MarTech Stack Audits" class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110" src="https://lh3.googleusercontent.com/aida/AP1WRLvZ5zSODy4fEZmTYxos6_PnWEAjTEoVEh_M7ZV7yMVeCyGLykGfRP3txx0JLqaXGAWzv3WRiQ9ShzdyqT9i2lTTF4V12YavRRVI2bQCmUwWJI-4-1cSZT_VXdRZOBUe9ON_ib5JwzWGdE6NvApbaoeiZdYnxElZZSp3q88ipGLrBnA_2j9J7KH8ebCIJnv8S30-w1W8j-Cc0IrKJk_re7DDxiOWGaI1TS8XtR7HE5BtLOr0jrUMswG6b2o">
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent opacity-100 transition-opacity"></div>
+</div>
+<div class="absolute bottom-0 left-0 p-6 md:p-10 w-full z-20">
+<div class="mb-3 md:mb-4"><span class="bg-primary text-white text-[10px] md:text-caption font-bold px-3 py-1 md:px-4 md:py-1.5 rounded-full shadow-md">STRATEGY</span></div>
+<span class="text-white/80 text-[10px] md:text-caption mb-2 md:mb-3 block uppercase tracking-widest">NOVEMBER 12, 2026</span>
+<h3 class="text-[24px] md:text-[40px] font-h3 mb-3 md:mb-4 text-white leading-tight font-bold">The Definitive Guide to MarTech Stack Audits</h3>
+<p class="text-white/90 mb-4 md:mb-6 text-[14px] md:text-[20px] leading-relaxed line-clamp-2 max-w-2xl">A comprehensive framework for identifying technical debt and optimizing your marketing infrastructure for the next fiscal year.</p>
+<div class="flex items-center text-white font-bold group/link cursor-pointer"><span class="text-[16px] md:text-[20px]">Read Full Analysis</span><span class="material-symbols-outlined ml-2 md:ml-3 text-[20px] md:text-[24px] group-hover/link:translate-x-2 transition-transform">arrow_forward</span></div>
+</div>
+</div>
+</div></div>
+<!-- Secondary Featured -->
+<div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6 md:gap-8">
+<div class="bg-white border border-outline-variant rounded-xl md:rounded-2xl p-6 md:p-8 group cursor-pointer transition-all duration-300 hover:shadow-xl hover:border-primary/30 flex flex-col justify-between">
+<div>
+<span class="bg-primary/10 text-primary text-[10px] md:text-caption font-bold px-2 py-0.5 md:px-3 md:py-1 rounded-lg mb-4 md:mb-5 inline-block">DATA</span>
+<h4 class="text-[20px] md:text-[32px] font-h3 mb-3 md:mb-4 group-hover:text-primary transition-colors font-bold leading-tight">Customer Data Platforms: The New Core</h4>
+<p class="text-on-surface-variant text-[14px] md:text-[20px] line-clamp-2 leading-relaxed">How modern CDPs are evolving from simple storage to real-time orchestration engines for the entire enterprise.</p>
+</div>
+<div class="mt-6 md:mt-8 pt-4 md:pt-6 border-t border-outline-variant/50 flex justify-between items-center">
+<span class="text-on-surface-variant text-[10px] md:text-caption font-medium uppercase">NOVEMBER 10, 2026</span>
+<span class="material-symbols-outlined text-primary bg-primary/5 p-2 rounded-full opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-all scale-90 md:scale-75 group-hover:scale-100">arrow_outward</span>
+</div>
+</div>
+<div class="bg-white border border-outline-variant rounded-xl md:rounded-2xl p-6 md:p-8 group cursor-pointer transition-all duration-300 hover:shadow-xl hover:border-primary/30 flex flex-col justify-between">
+<div>
+<span class="bg-primary/10 text-primary text-[10px] md:text-caption font-bold px-2 py-0.5 md:px-3 md:py-1 rounded-lg mb-4 md:mb-5 inline-block">AI &amp; ML</span>
+<h4 class="text-[20px] md:text-[32px] font-h3 mb-3 md:mb-4 group-hover:text-primary transition-colors font-bold leading-tight">AI-Driven Personalization at Scale</h4>
+<p class="text-on-surface-variant text-[14px] md:text-[20px] line-clamp-2 leading-relaxed">Implementing machine learning models that deliver hyper-relevant experiences across millions of unique customer touchpoints.</p>
+</div>
+<div class="mt-6 md:mt-8 pt-4 md:pt-6 border-t border-outline-variant/50 flex justify-between items-center">
+<span class="text-on-surface-variant text-[10px] md:text-caption font-medium uppercase">NOVEMBER 08, 2026</span>
+<span class="material-symbols-outlined text-primary bg-primary/5 p-2 rounded-full opacity-100 lg:opacity-0 lg:group-hover:opacity-100 transition-all scale-90 md:scale-75 group-hover:scale-100">arrow_outward</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Explore by Discipline -->
+<section class="reveal-node relative py-16 md:py-32 bg-surface-container-low z-0 active">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative">
+<div class="text-center mb-10 md:mb-20">
+<span class="text-primary font-bold uppercase tracking-[0.2em] text-[10px] md:text-caption mb-2 md:mb-4 block">DOMAINS</span>
+<h2 class="text-[32px] md:text-h1 font-h1 mb-4 md:mb-6 font-bold tracking-tight text-on-background">Explore by Discipline</h2>
+<p class="text-on-surface-variant max-w-xl mx-auto text-[14px] md:text-body leading-relaxed px-4">Navigate our curated knowledge base through specialized architectural domains tailored for the modern technologist.</p>
+</div>
+<!-- Reflow for mobile: Horizontal scroll or 2 col grid -->
+<div class="flex md:grid md:grid-cols-4 gap-4 md:gap-6 overflow-x-auto md:overflow-x-visible no-scrollbar pb-4 md:pb-0 px-margin-mobile md:px-0 -mx-margin-mobile md:mx-0">
+<div class="discipline-card min-w-[200px] md:min-w-0 flex-shrink-0 bg-white rounded-xl md:rounded-2xl p-6 md:p-10 border border-outline-variant flex flex-col items-center text-center group hover:border-primary transition-all duration-500 cursor-pointer hover:shadow-xl">
+<div class="w-16 h-16 md:w-20 md:h-20 bg-surface-container-low rounded-full flex items-center justify-center mb-4 md:mb-8 group-hover:bg-primary/10 transition-colors duration-500">
+<span class="material-symbols-outlined text-primary text-[32px] md:text-[40px] group-hover:scale-110 transition-transform" style="color: #F47C3C;">campaign</span>
+</div>
+<h5 class="font-bold mb-2 md:mb-3 text-[18px] md:text-h3">Marketing</h5>
+<p class="text-on-surface-variant text-[12px] md:text-caption">Traditional &amp; Digital Frameworks</p>
+</div>
+<div class="discipline-card min-w-[200px] md:min-w-0 flex-shrink-0 bg-white rounded-xl md:rounded-2xl p-6 md:p-10 border border-outline-variant flex flex-col items-center text-center group hover:border-primary transition-all duration-500 cursor-pointer hover:shadow-xl">
+<div class="w-16 h-16 md:w-20 md:h-20 bg-surface-container-low rounded-full flex items-center justify-center mb-4 md:mb-8 group-hover:bg-primary/10 transition-colors duration-500">
+<span class="material-symbols-outlined text-primary text-[32px] md:text-[40px] group-hover:scale-110 transition-transform" style="color: #F47C3C;">smart_toy</span>
+</div>
+<h5 class="font-bold mb-2 md:mb-3 text-[18px] md:text-h3">AI</h5>
+<p class="text-on-surface-variant text-[12px] md:text-caption">Automation &amp; Intelligence</p>
+</div>
+<div class="discipline-card min-w-[200px] md:min-w-0 flex-shrink-0 bg-white rounded-xl md:rounded-2xl p-6 md:p-10 border border-outline-variant flex flex-col items-center text-center group hover:border-primary transition-all duration-500 cursor-pointer hover:shadow-xl">
+<div class="w-16 h-16 md:w-20 md:h-20 bg-surface-container-low rounded-full flex items-center justify-center mb-4 md:mb-8 group-hover:bg-primary/10 transition-colors duration-500">
+<span class="material-symbols-outlined text-primary text-[32px] md:text-[40px] group-hover:scale-110 transition-transform" style="color: #F47C3C;">developer_board</span>
+</div>
+<h5 class="font-bold mb-2 md:mb-3 text-[18px] md:text-h3">Technology</h5>
+<p class="text-on-surface-variant text-[12px] md:text-caption">Stack Integration &amp; Ops</p>
+</div>
+<div class="discipline-card min-w-[200px] md:min-w-0 flex-shrink-0 bg-white rounded-xl md:rounded-2xl p-6 md:p-10 border border-outline-variant flex flex-col items-center text-center group hover:border-primary transition-all duration-500 cursor-pointer hover:shadow-xl">
+<div class="w-16 h-16 md:w-20 md:h-20 bg-surface-container-low rounded-full flex items-center justify-center mb-4 md:mb-8 group-hover:bg-primary/10 transition-colors duration-500">
+<span class="material-symbols-outlined text-primary text-[32px] md:text-[40px] group-hover:scale-110 transition-transform" style="color: #F47C3C;">analytics</span>
+</div>
+<h5 class="font-bold mb-2 md:mb-3 text-[18px] md:text-h3">Analytics</h5>
+<p class="text-on-surface-variant text-[12px] md:text-caption">Measurement &amp; Attribution</p>
+</div>
+</div>
+<div class="mt-8 md:mt-12 flex justify-center">
+<button class="flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all text-[14px] md:text-body">
+                        Explore All 12 Disciplines <span class="material-symbols-outlined text-[20px]">grid_view</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Latest Technical Articles -->
+<section class="reveal-node relative py-16 md:py-40 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop bg-background active">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between mb-12 md:mb-20 gap-6">
+<div>
+<h2 class="text-[32px] md:text-h1 font-h1 text-left font-bold tracking-tight text-on-background">Latest Technical Articles</h2>
+<p class="text-on-surface-variant mt-2 text-left text-[14px] md:text-body">Deep technical dives published weekly by industry experts.</p>
+</div>
+<button class="text-[14px] md:text-body border border-outline-variant px-5 py-2.5 md:px-6 md:py-3 rounded-lg md:rounded-xl hover:bg-surface-container-low transition-all font-medium flex items-center gap-2">
+<span class="material-symbols-outlined text-[20px]">filter_list</span> Filter by Date
+                </button>
+</div>
+<div class="space-y-12 md:space-y-24">
+<!-- Article 1 -->
+<article class="stagger-item grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 items-center group">
+<div class="md:col-span-5 aspect-[16/9] md:aspect-[4/3] rounded-2xl md:rounded-3xl overflow-hidden border border-outline-variant shadow-lg group-hover:shadow-primary/20 transition-all">
+<img alt="The Role of Media" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpDgiaPXCKRjgoS8OrR-bCxREmqFW_FHYpn9SNueNM96Dy9O7TnsOfMVUrH0hLfRSrMYLx4m6STSabRgzfkXJ8sEmxPYha7Sk4k541V_5l5lcjwzqg-BClX14zjyEphfXD2Vur97_SgAQfzV9j2GuPYBqQvkflHYXXisIpTyjCNTJK7n_rkvxx3EgKARVu4xP2cx9jBsD6sRbZAvOC5V9CL4RxpJYQcaf0tyLQw86LC61oziBSSGbg8yB-QL2-54hs0Kw5kjbwH_c">
+</div>
+<div class="md:col-span-7">
+<div class="flex flex-wrap items-center gap-3 md:gap-4 mb-4 md:mb-5">
+<span class="text-[10px] md:text-caption font-bold text-primary bg-primary/5 px-3 py-1 rounded-full uppercase tracking-wider">ANALYTICS</span>
+<span class="text-on-surface-variant text-[10px] md:text-caption flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span> Nov 02, 2026 • 8 min read</span>
+</div>
+<h3 class="font-h3 mb-3 md:mb-5 group-hover:text-primary transition-colors leading-tight font-bold text-[22px] md:text-[32px]">The Role of Media in Modern Marketing</h3>
+<p class="text-on-surface-variant mb-6 md:mb-8 leading-relaxed text-[15px] md:text-[20px]">As third-party cookies phase out, server-side implementations have moved from 'best practice' to 'business critical'.</p>
+<div class="flex items-center gap-3 p-2.5 md:p-3 bg-surface-container-low rounded-xl md:rounded-2xl w-fit pr-6">
+<div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-[14px] md:text-body">JD</div>
+<div>
+<p class="font-bold leading-none text-[15px] md:text-[20px]">Jason Dhillon</p>
+<p class="text-[10px] md:text-caption text-on-surface-variant mt-1">Head of Engineering</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Article 2 (Reverse on MD+) -->
+<article class="stagger-item grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 items-center group">
+<div class="md:col-span-5 md:order-2 aspect-[16/9] md:aspect-[4/3] rounded-2xl md:rounded-3xl overflow-hidden border border-outline-variant shadow-lg group-hover:shadow-primary/20 transition-all">
+<img alt="Startups Brand Visibility" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAah3s-xg4xklChopAAzWrUpJvUUSRCaXnqDLo_wOFuV3imJtjP-VBLOtjuoHOcGPKhBsNNG_qvHdgg0lb5lyFBr8fOt0ILeZBZo4pX9QUqfSGP0vJ138XqvDSJc5Mxasj7ziZvRB1OrtsnR_vIswux0bkbTu9tg-YOLc_PU_2tQRjA1ODHyEWGSjFPCI_AWLvPQQYwLI_d9q_jr5WeBrNOIOrcPHwJKkdA4SUVpZBLhlKVdUO2ZN1NzaDJ4yfzTTUG3QfDAXPUUWE">
+</div>
+<div class="md:col-span-7 md:order-1">
+<div class="flex flex-wrap items-center gap-3 md:gap-4 mb-4 md:mb-5">
+<span class="text-[10px] md:text-caption font-bold text-primary bg-primary/5 px-3 py-1 rounded-full uppercase tracking-wider">BRANDING</span>
+<span class="text-on-surface-variant text-[10px] md:text-caption flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span> Oct 28, 2026 • 12 min read</span>
+</div>
+<h3 class="font-h3 mb-3 md:mb-5 group-hover:text-primary transition-colors leading-tight font-bold text-[22px] md:text-[32px]">How Startups Build Strong Brand Visibility</h3>
+<p class="text-on-surface-variant mb-6 md:mb-8 leading-relaxed text-[15px] md:text-[20px]">Traditional DCO is being disrupted by generative models. Learn how to architect a system that generates thousands of on-brand variations.</p>
+<div class="flex items-center gap-3 p-2.5 md:p-3 bg-surface-container-low rounded-xl md:rounded-2xl w-fit pr-6">
+<div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-[14px] md:text-body">SM</div>
+<div>
+<p class="font-bold leading-none text-[15px] md:text-[20px]">Sarah Miller</p>
+<p class="text-[10px] md:text-caption text-on-surface-variant mt-1">Creative Tech Lead</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Article 3 -->
+<article class="stagger-item grid grid-cols-1 md:grid-cols-12 gap-6 md:gap-10 items-center group">
+<div class="md:col-span-5 aspect-[16/9] md:aspect-[4/3] rounded-2xl md:rounded-3xl overflow-hidden border border-outline-variant shadow-lg group-hover:shadow-primary/5 transition-all">
+<img alt="The Future of MarTech" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDj0mRNIo4PFiNRCJlLglMzo_yKVnihoaZOTDxkVzzJGkeCMXwn35pMOKT4PTWpWBCKGFcphuNhT8T26jBkri-BSi40xT0tS-qcRU1_9Fbo1fWAasO2shbbBse7MZ3x1DUS-OfGzjbjgUUu2YKfmIOrKRUkdPJK3y6jkPT7UNQUxcM80juboTBKH3xYPLvKoZ3kyQCqSO_dSdjds0wkFM4KwvY3Lh4WGq1CWADNAC_DUoslr0fWxFrMif1B0ejtrGXjcY47t9ZnUTE">
+</div>
+<div class="md:col-span-7">
+<div class="flex flex-wrap items-center gap-3 md:gap-4 mb-4 md:mb-5">
+<span class="text-[10px] md:text-caption font-bold text-primary bg-primary/5 px-3 py-1 rounded-full uppercase tracking-wider">TECHNOLOGY</span>
+<span class="text-on-surface-variant text-[10px] md:text-caption flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span> Oct 15, 2026 • 10 min read</span>
+</div>
+<h3 class="font-h3 mb-3 md:mb-5 group-hover:text-primary transition-colors leading-tight font-bold text-[22px] md:text-[32px]">The Future of Marketing Technology</h3>
+<p class="text-on-surface-variant mb-6 md:mb-8 leading-relaxed text-[15px] md:text-[20px]">Exploring the convergence of decentralized data and autonomous agents in the next generation of the stack.</p>
+<div class="flex items-center gap-3 p-2.5 md:p-3 bg-surface-container-low rounded-xl md:rounded-2xl w-fit pr-6">
+<div class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold text-[14px] md:text-body">AM</div>
+<div>
+<p class="font-bold leading-none text-[15px] md:text-[20px]">Alex Mercer</p>
+<p class="text-[10px] md:text-caption text-on-surface-variant mt-1">Principal Architect</p>
+</div>
+</div>
+</div>
+</article>
+</div>
+<div class="mt-16 md:mt-24 flex justify-center">
+<button class="group bg-surface-container-lowest border border-outline-variant px-8 py-3.5 md:px-12 md:py-5 rounded-xl md:rounded-2xl font-bold hover:border-primary transition-all text-[14px] md:text-body flex items-center gap-3">
+                    Load More Articles <span class="material-symbols-outlined group-hover:rotate-180 transition-transform text-[20px]">refresh</span>
+</button>
+</div>
+</section>
+<!-- Advanced Knowledge Assets -->
+<section class="reveal-node bg-inverse-surface text-white py-20 md:py-40 relative active">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative">
+<div class="mb-12 md:mb-20 text-center">
+<span class="text-[10px] md:text-caption font-bold mb-2 md:mb-4 block uppercase tracking-widest text-[#F47C3C]" style="color: #F47C3C;">RESEARCH DEPOT</span>
+<h2 class="text-[32px] md:text-h1 font-h1 font-bold tracking-tight">Advanced Knowledge Assets</h2>
+<div class="w-16 md:w-24 h-1 mx-auto mt-4 md:mt-6 rounded-full bg-[#F47C3C]" style="background-color: #F47C3C;"></div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
+<!-- Guides -->
+<div class="bg-white/5 backdrop-blur-sm p-8 md:p-10 rounded-2xl md:rounded-3xl border border-white/10 group hover:border-[#F47C3C] transition-all duration-500 hover:bg-white/10 flex flex-col h-full">
+<div class="w-12 h-12 md:w-16 md:h-16 bg-[#F47C3C]/20 rounded-xl md:rounded-2xl flex items-center justify-center mb-6 md:mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px] md:text-[40px] text-[#F47C3C]" style="color: #F47C3C;">book</span>
+</div>
+<h4 class="text-[20px] md:text-h3 font-h3 font-bold mb-3 md:mb-4">Technical Guides</h4>
+<p class="text-white/60 mb-6 md:mb-8 text-[14px] md:text-body leading-relaxed flex-grow">Step-by-step implementation blueprints for complex marketing technology deployments.</p>
+<ul class="space-y-3 md:space-y-4 mb-8 md:mb-10">
+<li class="flex items-center text-white/80 text-[14px] md:text-body"><span class="material-symbols-outlined text-[18px] md:text-[20px] mr-2 md:mr-3 text-[#F47C3C]" style="color: #F47C3C;">check_circle</span> CDP Implementation Guide</li>
+<li class="flex items-center text-white/80 text-[14px] md:text-body"><span class="material-symbols-outlined text-[18px] md:text-[20px] mr-2 md:mr-3 text-[#F47C3C]" style="color: #F47C3C;">check_circle</span> GA4 BigQuery Export Setup</li>
+</ul>
+<button class="font-bold flex items-center group-hover:gap-4 transition-all text-[14px] md:text-body border px-5 py-2 md:px-6 md:py-2.5 rounded-lg md:rounded-xl hover:bg-[#F47C3C]/10 text-[#F47C3C] border-[#F47C3C]" style="color: #F47C3C; border-color: #F47C3C;">Download Index <span class="material-symbols-outlined ml-2 text-[20px]" style="color: #F47C3C;">download</span></button>
+</div>
+<!-- Reports -->
+<div class="bg-white/5 backdrop-blur-sm p-8 md:p-10 rounded-2xl md:rounded-3xl border border-white/10 group hover:border-[#F47C3C] transition-all duration-500 hover:bg-white/10 flex flex-col h-full">
+<div class="w-12 h-12 md:w-16 md:h-16 bg-[#F47C3C]/20 rounded-xl md:rounded-2xl flex items-center justify-center mb-6 md:mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px] md:text-[40px] text-[#F47C3C]" style="color: #F47C3C;">file_open</span>
+</div>
+<h4 class="text-[20px] md:text-h3 font-h3 font-bold mb-3 md:mb-4">Market Reports</h4>
+<p class="text-white/60 mb-6 md:mb-8 text-[14px] md:text-body leading-relaxed flex-grow">Quarterly data-driven insights on market share, spend trends, and vendor landscape shifts.</p>
+<ul class="space-y-3 md:space-y-4 mb-8 md:mb-10">
+<li class="flex items-center text-white/80 text-[14px] md:text-body"><span class="material-symbols-outlined text-[18px] md:text-[20px] mr-2 md:mr-3 text-[#F47C3C]" style="color: #F47C3C;">check_circle</span> Q3 2026 AdTech Spend Report</li>
+<li class="flex items-center text-white/80 text-[14px] md:text-body"><span class="material-symbols-outlined text-[18px] md:text-[20px] mr-2 md:mr-3 text-[#F47C3C]" style="color: #F47C3C;">check_circle</span> SaaS Benchmarking 2026</li>
+</ul>
+<button class="font-bold flex items-center group-hover:gap-4 transition-all text-[14px] md:text-body border px-5 py-2 md:px-6 md:py-2.5 rounded-lg md:rounded-xl hover:bg-[#F47C3C]/10 text-[#F47C3C] border-[#F47C3C]" style="color: #F47C3C; border-color: #F47C3C;">Access Data <span class="material-symbols-outlined ml-2 text-[20px]" style="color: #F47C3C;">bar_chart</span></button>
+</div>
+<!-- Tools -->
+<div class="bg-white/5 backdrop-blur-sm p-8 md:p-10 rounded-2xl md:rounded-3xl border border-white/10 group hover:border-[#F47C3C] transition-all duration-500 hover:bg-white/10 flex flex-col h-full sm:col-span-2 lg:col-span-1 max-w-md mx-auto sm:max-w-none w-full">
+<div class="w-12 h-12 md:w-16 md:h-16 bg-[#F47C3C]/20 rounded-xl md:rounded-2xl flex items-center justify-center mb-6 md:mb-8 group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px] md:text-[40px] text-[#F47C3C]" style="color: #F47C3C;">settings</span>
+</div>
+<h4 class="text-[20px] md:text-h3 font-h3 font-bold mb-3 md:mb-4">Tools &amp; Templates</h4>
+<p class="text-white/60 mb-6 md:mb-8 text-[14px] md:text-body leading-relaxed flex-grow">Practical calculators, RFP templates, and audit checklists for operational excellence.</p>
+<ul class="space-y-3 md:space-y-4 mb-8 md:mb-10">
+<li class="flex items-center text-white/80 text-[14px] md:text-body"><span class="material-symbols-outlined text-[18px] md:text-[20px] mr-2 md:mr-3 text-[#F47C3C]" style="color: #F47C3C;">check_circle</span> MarTech Stack Audit Canvas</li>
+<li class="flex items-center text-white/80 text-[14px] md:text-body"><span class="material-symbols-outlined text-[18px] md:text-[20px] mr-2 md:mr-3 text-[#F47C3C]" style="color: #F47C3C;">check_circle</span> Attribution ROI Calculator</li>
+</ul>
+<button class="font-bold flex items-center group-hover:gap-4 transition-all text-[14px] md:text-body border px-5 py-2 md:px-6 md:py-2.5 rounded-lg md:rounded-xl hover:bg-[#F47C3C]/10 text-[#F47C3C] border-[#F47C3C]" style="color: #F47C3C; border-color: #F47C3C;">Get Toolkit <span class="material-symbols-outlined ml-2 text-[20px]" style="color: #F47C3C;">grid_view</span></button>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="reveal-node py-16 md:py-40 max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop active">
+<div class="relative bg-surface-container-high border border-outline-variant p-10 md:p-24 flex flex-col items-center text-center rounded-[2rem] md:rounded-[3rem] overflow-hidden shadow-xl">
+<div class="absolute top-0 right-0 w-48 h-48 md:w-80 md:h-80 bg-primary/5 rounded-full -mr-20 -mt-20 md:-mr-32 md:-mt-32 blur-3xl"></div>
+<div class="absolute bottom-0 left-0 w-48 h-48 md:w-80 md:h-80 bg-primary/5 rounded-full -ml-20 -mb-20 md:-ml-32 md:-mb-32 blur-3xl"></div>
+<div class="relative z-10 flex flex-col items-center w-full">
+<h2 class="text-[32px] md:text-h1 font-h1 mb-4 md:mb-8 text-on-background leading-tight">Ready to Explore More?</h2>
+<p class="text-on-surface-variant max-w-2xl mb-8 md:mb-12 text-[16px] md:text-h3 font-medium leading-relaxed">Join 15,000+ marketing professionals who rely on MarTechAdda for their daily dose of knowledge architecture.</p>
+<div class="flex flex-col sm:flex-row gap-4 md:gap-6 justify-center w-full sm:w-auto">
+<button class="w-full sm:w-auto bg-primary text-white px-10 py-4 md:px-12 md:py-5 rounded-xl md:rounded-2xl font-bold hover:bg-primary/90 transition-all shadow-lg text-[16px] md:text-body">Explore Articles</button>
+<button class="w-full sm:w-auto bg-white/80 backdrop-blur-md border border-outline-variant text-on-surface px-10 py-4 md:px-12 md:py-5 rounded-xl md:rounded-2xl font-bold hover:bg-surface-container-high transition-all shadow-md text-[16px] md:text-body">Contact Support</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="reveal-node bg-black border-t border-white/10 w-full py-16 md:py-24 text-white/90 active">
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-12 md:gap-16 mb-16 md:mb-20">
+<div class="md:col-span-4">
+<div class="flex items-center gap-3 mb-6 md:mb-8">
+<img alt="MarTechAdda Logo" class="h-6 md:h-8 object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLsAjJOH5gSSWZh6eiUQMqnH7CONt_fCdt4jg_oebSVm9Rv7EOlhR5f2ZzhvEzODTFs_bad8t-_GjTcLOZxMzgWPR9agMmNnsVDWfEdiKCn13m2nAvwMB9y2skOZu4_8084bKfhpPRxJ-LMa5wGu2iWVxLsXdiaOu6s_fLg3jZxSG2iIRV1IJl4U7ECvsNosCQopqThve522yR2BoZDMB3w04yfpAFqTJvtOVC-lLUPGEU9Jh5DtKvMPpu0">
+<span class="text-[20px] md:text-h3 font-h3 text-white">MarTechAdda</span>
+</div>
+<p class="text-white/60 text-[14px] md:text-body mb-6 md:mb-8 max-w-xs leading-relaxed">The premier architectural resource for the modern marketing technologist.</p>
+<div class="flex gap-4">
+<a class="w-10 h-10 md:w-12 md:h-12 bg-white/5 rounded-lg md:rounded-xl flex items-center justify-center text-white hover:text-primary hover:bg-white/10 transition-all border border-transparent hover:border-primary/20" href="#">
+<span class="material-symbols-outlined text-[20px] md:text-[24px]">public</span>
+</a>
+<a class="w-10 h-10 md:w-12 md:h-12 bg-white/5 rounded-lg md:rounded-xl flex items-center justify-center text-white hover:text-primary hover:bg-white/10 transition-all border border-transparent hover:border-primary/20" href="#">
+<span class="material-symbols-outlined text-[20px] md:text-[24px]">share</span>
+</a>
+<a class="w-10 h-10 md:w-12 md:h-12 bg-white/5 rounded-lg md:rounded-xl flex items-center justify-center text-white hover:text-primary hover:bg-white/10 transition-all border border-transparent hover:border-primary/20" href="#">
+<span class="material-symbols-outlined text-[20px] md:text-[24px]">mail</span>
+</a>
+</div>
+</div>
+<div class="md:col-span-8 grid grid-cols-2 sm:grid-cols-3 gap-8 md:gap-12">
+<div>
+<h6 class="font-bold mb-6 md:mb-8 text-white text-[10px] md:text-caption uppercase tracking-widest">Ecosystem</h6>
+<ul class="space-y-3 md:space-y-4">
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Knowledge Base</a></li>
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Community</a></li>
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Experts Directory</a></li>
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Podcasts</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-bold mb-6 md:mb-8 text-white text-[10px] md:text-caption uppercase tracking-widest">Categories</h6>
+<ul class="space-y-3 md:space-y-4">
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Strategy</a></li>
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">AI &amp; ML</a></li>
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">AdTech</a></li>
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Analytics</a></li>
+</ul>
+</div>
+<div class="col-span-2 sm:col-span-1">
+<h6 class="font-bold mb-6 md:mb-8 text-white text-[10px] md:text-caption uppercase tracking-widest">Resources</h6>
+<ul class="space-y-3 md:space-y-4">
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Guides</a></li>
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Research Papers</a></li>
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Market Data</a></li>
+<li class=""><a class="text-white/60 hover:text-primary transition-colors text-[14px] md:text-body" href="#">Sitemap</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="pt-8 md:pt-10 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6 md:gap-8 text-center md:text-left">
+<p class="text-white/40 text-[10px] md:text-caption">© 2026 MarTechAdda. All rights reserved. Knowledge Architecture for Marketing Professionals.</p>
+<div class="flex flex-wrap justify-center gap-6 md:gap-8">
+<a class="text-white/40 hover:text-primary text-[10px] md:text-caption" href="#">Privacy Policy</a>
+<a class="text-white/40 hover:text-primary text-[10px] md:text-caption" href="#">Terms of Service</a>
+<a class="text-white/40 hover:text-primary text-[10px] md:text-caption" href="#">Cookie Policy</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+        const observerOptions = { threshold: 0.1 };
+        const revealObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('active');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.reveal-node').forEach(node => {
+            revealObserver.observe(node);
+        });
+
+        // Hero Carousel simple logic
+        const carouselItems = document.querySelectorAll('.carousel-item');
+        let currentSlide = 0;
+        setInterval(() => {
+            carouselItems[currentSlide].classList.remove('active');
+            carouselItems[currentSlide].classList.add('hidden');
+            currentSlide = (currentSlide + 1) % carouselItems.length;
+            carouselItems[currentSlide].classList.remove('hidden');
+            carouselItems[currentSlide].classList.add('active');
+        }, 5000);
+
+        window.onscroll = function() {
+            let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            let scrolled = (winScroll / height) * 100;
+            document.getElementById("progressBar").style.width = scrolled + "%";
+        };
+    </script>
+
+
+</body></html>

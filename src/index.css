@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block');
+
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container;
+  }
+}
+
+/* Custom Styles */
+.reading-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #006b58 0%, #27c5a5 100%);
+  z-index: 100;
+  width: 0%;
+  transition: width 0.1s ease-out;
+}
+
+/* Scroll reveal animations */
+.reveal-node {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+.reveal-node.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Stagger animations for list items */
+.stagger-item {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: transform, opacity;
+}
+
+.reveal-node.active .stagger-item {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-node.active .stagger-item:nth-child(1) { transition-delay: 100ms; }
+.reveal-node.active .stagger-item:nth-child(2) { transition-delay: 200ms; }
+.reveal-node.active .stagger-item:nth-child(3) { transition-delay: 300ms; }
+.reveal-node.active .stagger-item:nth-child(4) { transition-delay: 400ms; }
+
+/* Custom utility for hiding scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Hero background carousel transitions */
+.carousel-item {
+  transition: opacity 1s ease-in-out;
+  position: absolute;
+  inset: 0;
+}
